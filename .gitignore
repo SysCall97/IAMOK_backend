@@ -1,0 +1,6 @@
+.env
+Dockerfile
+fly.toml
+/node_modules
+/dist
+/logs
