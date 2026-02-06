@@ -67,6 +67,7 @@ app.post(
   sendOtpLimiter,
   async (req, res) => {
     const { phone } = req.body;
+    console.log(`OTP reuest for ${phone}`)
     if (!phone) return res.status(400).json({ error: "Phone required" });
 
     try {
@@ -123,6 +124,6 @@ app.post(
 app.get("/health", (req, res) => res.send("OK"));
 
 
-app.listen(PORT, () =>
+app.listen(PORT, '0.0.0.0', () =>
   console.log(`OTP server running on port ${PORT}`)
 );
